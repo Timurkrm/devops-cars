@@ -1,0 +1,12 @@
+.git
+.github
+.env*
+*.md
+*.log
+*.out
+*.exe
+Dockerfile*
+compose*.yaml
+migrations/
+*_test.go
+*.sh

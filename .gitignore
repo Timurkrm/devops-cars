@@ -1,0 +1,6 @@
+.env
+*.log
+*.out
+*.exe
+/cars
+benchmark.txt
